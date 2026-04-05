@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Task Manager SaaS project in C++ and nodejs",
   "license": "ISC",
-  "author": "",
+  "author": "3th0-0",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
